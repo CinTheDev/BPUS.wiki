@@ -1,7 +1,7 @@
 Welcome to the BPUS wiki!
 # Contents
 #### Renderer
-* [renderer](https://github.com/CinTheDev/BPUS/wiki/Renderer.cpp)
+* [renderer](https://github.com/CinTheDev/BPUS/wiki/renderer.cpp)
 * [shaderClass](https://github.com/CinTheDev/BPUS/wiki/shaderClass)
 * [Texture](https://github.com/CinTheDev/BPUS/wiki/Texture)
 * [VAO](https://github.com/CinTheDev/BPUS/wiki/VAO)
