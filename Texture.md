@@ -1,11 +1,11 @@
 # Description
-This is used to store a Texture used by OpenGL.
+Texture is used to store a texture used by OpenGL.
 
 # Includes
 * glad.h
 * glfw3.h
-* Image.h
-* shaderClass.h
+* [Image.h](https://github.com/CinTheDev/BPUS/wiki/Image)
+* [shaderClass.h](https://github.com/CinTheDev/BPUS/wiki/shaderClass)
 
 # Variables
     GLuint ID;
