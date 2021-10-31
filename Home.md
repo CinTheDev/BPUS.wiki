@@ -60,14 +60,14 @@ Another one of my goals is to use as few libraries as possible. Here's the list 
 
 # Workflows
 ## Creating objects
-1. Create a pointer for the object, as the pointer type you can either choose `Object` or the required custom Object. If you chose to use `Object*` as the type, then you can change the type of custom Object of it if you want to. The other option limits the reconstruction to the given custom Object.
+1. Create a pointer for the object, as the pointer type you can either choose [Object](https://github.com/CinTheDev/BPUS/wiki/Object) or the required custom Object. If you chose to use [Object*](https://github.com/CinTheDev/BPUS/wiki/Object) as the type, then you can change the type of custom Object of it if you want to. The other option limits the reconstruction to the given custom Object.
 2. Initialize the pointer with `new [Object type or plain Object if you want the object to do nothing]`
 3. Call `Obj_M::create([pointer]);`
 
 ## Recreating objects
-1. Call `delete` on the object (we don't want any memory leaks)
-2. Use the constructor on the object again. If the type is just plain Object, you can use another constructor if you want to.
+1. Call `delete` on the object pointer (we don't want any memory leaks)
+2. Use the constructor on the object again. If the type is just plain [Object](https://github.com/CinTheDev/BPUS/wiki/Object), you can use another constructor if you want to.
 
 ## Deleting objects
-1. Call `Obj_M::remove([pointer])
+1. Call `Obj_M::remove([pointer])`
 2. Delete the pointer (don't cause a memory leak)
