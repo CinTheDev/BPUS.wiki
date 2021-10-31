@@ -1,5 +1,5 @@
 # Description
-This class is a general layout for an Object, and is therefore designed to be inherited from.
+This class is a general layout for an Object and is therefore designed to be inherited from.
 # Includes
 * Texture.h
 # Variables
@@ -18,7 +18,7 @@ This class is a general layout for an Object, and is therefore designed to be in
 * _z_ is the draw order compared to other objects. A lower value means it gets drawn on top of other objects.
 
 # Functions
-## Contructors
+## Constructors
     Object(Vector2 pos, Texture* img, Vector2 s, float r);
     Object(Vector2 pos, Texture* img, Vector2 s);
     Object(Vector2 pos, Texture* img);
