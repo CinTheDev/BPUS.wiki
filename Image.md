@@ -1,10 +1,10 @@
 # Description
-Image was previously directly used by the renderer, now it just temporarily holds info for `Texture`.
+Image was previously directly used by the [renderer](https://github.com/CinTheDev/BPUS/wiki/renderer.cpp), now it just temporarily holds info for [Texture](https://github.com/CinTheDev/BPUS/wiki/Texture).
 
 # Includes
 * stdint.h
 * cstdio
-* utils.cpp
+* [utils.cpp](https://github.com/CinTheDev/BPUS/wiki/utils.cpp)
 
 # Variables
     uint8_t* data = NULL;
