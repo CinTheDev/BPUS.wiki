@@ -1,7 +1,16 @@
 # Description
 This class is a general layout for an Object and is therefore designed to be inherited from.
+
 # Includes
 * Texture.h
+
+# Structs
+    struct UpdateArguments {
+        GLFWwindow* window;
+        float deltatime;
+    };
+This struct is used for update functions and contains the window and the delta time (The time used to render one frame).
+
 # Variables
     public:
         Vector2 position;
