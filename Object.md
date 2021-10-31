@@ -2,7 +2,7 @@
 This class is a general layout for an Object and is therefore designed to be inherited from.
 
 # Includes
-* Texture.h
+* [Texture.h](https://github.com/CinTheDev/BPUS/wiki/Texture)
 
 # Structs
     struct UpdateArguments {
@@ -35,8 +35,8 @@ This struct is used for update functions and contains the window and the delta t
 All constructors do the same thing, but the ones with fewer parameters use standard values.
 * _pos_ is the position of the object
 * _img_ is a pointer to the texture of the object
-* _s_ is the scale and normally (1, 1)
-* _r_ is the rotation and normally 0
+* _s_ is the scale and normally `(1, 1)`
+* _r_ is the rotation and normally `0`
 
 ## Virtual functions
     virtual void init();
