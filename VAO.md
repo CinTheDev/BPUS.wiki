@@ -3,6 +3,7 @@ VAO stands for Vertex Array Object and is used by the renderer as a Vertex Array
 
 # Includes
 * glad.h
+* VBO.h
 
 # Variables
     GLuint ID;
